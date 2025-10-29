@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parfum Market</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./bootstrap.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+<body style="background-color: #211E1C;">
+    
+
+    <!-- navbar -->
+    <div class="navbar">
+        
+        <div class="container navvv d-flex justify-content-between">
+
+            <div class="nav-location d-flex align-items-center gap-3">
+                <i class="fa-solid fa-paper-plane"></i>
+                <p>Ваш город: Москва</p>
+            </div>
+
+            <div class="nav-links d-flex justify-content-center align-items-center gap-5">
+                    <a href="">Бонусы</a>
+                    <a href="">Документация</a>
+                    <a href="">О нас</a>
+                    <div class="tel">
+                    <a class="phone d-flex gap-2 align-items-center" href="">
+                            <i class="fa-solid fa-phone-volume"></i>7(937) 136 - 77 - 66</a>
+                    </div>    
+            </div>
+
+        </div>
+
+        <div class="container d-flex justify-content-between">
+
+                    <a class="navbar-brand"><img src="./img/logo.png" alt="logo"></a>
+
+                    <form class="d-flex nav-form gap-3" role="search">
+
+                        <div class="collapse" id="navbarToggleExternalContent" data-bs-theme="dark"></div>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarToggleExternalContent" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span>
+                        Каталог</button>
+
+                        <input class="form-control serch me-2" type="search" placeholder="Найти парфюм.." aria-label="Search"/>
+
+                    </form>
+
+                    <div class="nav-ico d-flex gap-4">
+                        <i class="fa-solid fa-user"></i>
+                        <i class="fa-solid fa-bag-shopping"></i>
+                    </div>
+
+        </div>
+
+    </div>
+    <!-- navbar end -->
+
+
+    <!-- header -->
+    <div id="headerCarousel" class="carousel slide header-carousel" data-bs-ride="carousel" data-bs-interval="6000">
+
+        <div class="carousel-inner">
+
+            <!-- SLIDE 1 -->
+            <div class="carousel-item active" style="background-image: url('./img/header1.png');">
+                <div class="carousel-caption">
+                    <h1>Оптовая продажа люксовой парфюмерии с маржой до 100% и доставкой по РФ и СНГ</h1>
+                    <p>В наличии более <span>500</span> ароматов</p>
+                </div>
+            </div>
+
+            <!-- SLIDE 2 -->
+            <div class="carousel-item" style="background-image: url('./img/header2.png');">
+                <div class="carousel-caption">
+                    <h1>Оптовая продажа люксовой парфюмерии с маржой до 100% и доставкой по РФ и СНГ</h1>
+                    <p>В наличии более <span>500</span> ароматов</p>
+                </div>
+            </div>
+
+            <!-- SLIDE 3 -->
+            <div class="carousel-item" style="background-image: url('./img/header3.png');">
+                <div class="carousel-caption">
+                    <h1>Оптовая продажа люксовой парфюмерии с маржой до 100% и доставкой по РФ и СНГ</h1>
+                    <p>В наличии более <span>500</span> ароматов</p>
+                </div>
+            </div>
+
+            <!-- SLIDE 4 -->
+            <div class="carousel-item" style="background-image: url('./img/header-4.png');">
+                <div class="carousel-caption">
+                    <h1>Оптовая продажа люксовой парфюмерии с маржой до 100% и доставкой по РФ и СНГ</h1>
+                    <p>В наличии более <span>500</span> ароматов</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    <!-- header end -->
+
+
+    <!-- shop -->
+    <div class="shop">
+        <div class="container d-flex flex-column justify-content-center">
+
+            <div class="shop-txt">
+                <h2>Популярные ароматы</h2>
+            </div>
+
+            <div class="row d-flex gap-3 text-center">
+
+                <div class="col shop-item d-flex flex-column justify-content-between" style="background-image: url(./img/Victoria.png);">
+
+                    <div class="s-top">
+                        <h4>Для неё</h4>
+                    </div>
+
+                    <div class="v-korzinu">
+                        <h4>Victoria Secret Bombshell</h4>
+                        <a href=""><button class="vk-btn">в корзину</button></a>
+                    </div>
+
+                </div>
+
+                <div class="col shop-item d-flex flex-column justify-content-between" style="background-image: url(./img/Aventus.png);">
+
+                    <div class="s-top">
+                        <h4>Для неё</h4>
+                    </div>
+
+                    <div class="v-korzinu">
+                        <h4>Victoria Secret Bombshell</h4>
+                        <a href=""><button class="vk-btn">в корзину</button></a>
+                    </div>
+
+                </div>
+
+                <div class="col shop-item d-flex flex-column justify-content-between" style="background-image: url(./img/Narcotiqe.png);">
+
+                    <div class="s-top">
+                        <h4>Для неё</h4>
+                    </div>
+
+                    <div class="v-korzinu">
+                        <h4>Victoria Secret Bombshell</h4>
+                        <a href=""><button class="vk-btn">в корзину</button></a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <!-- shop end -->
+
+
+    <!-- bonus -->
+    <div class="bonus">
+
+        
+        <div class="container bonus-txt">
+            <h1>Бонусы от покупок</h1>
+        </div>
+
+        <div class="container-fluid bonus-bg d-flex justify-content-center align-items-center" style="background-image: url(./img/bonus.png);">
+
+            <div class="col-7 bonus-texts d-flex flex-column gap-4 justify-content-center">
+                <h2>Получайте кэшбэк за покупки</h2>
+
+                <p>Бонусные баллы за регистрацию и покупки</p>
+
+                <a href=""><button>Узнать подробнее</button></a>
+            </div>
+
+        </div>
+
+    </div>
+    <!-- bonus end -->
+
+
+    <!-- catalog -->
+    <div class="katalog">
+
+        <div class="container catalog-t">
+            <h2>Каталог</h2>
+        </div>
+
+        <div class="container d-flex gap-5">
+
+            <div class="catalog">
+
+                <details class="filters-dropdown">
+
+                    <summary>Фильтры <span class="icon"></span></summary>
+
+                    <div class="filters-content">
+
+                        <!-- Ichki dropdownlar -->
+                        <details class="inner-dropdown">
+                            <summary>Бренд <span class="icon"></span></summary>
+                            <div class="dropdown-content">— Chanel, Dior, и т.д.</div>
+                        </details>
+
+                        <details class="inner-dropdown">
+                            <summary>Стоимость <span class="icon"></span></summary>
+                            <div class="dropdown-content">— 0 - 5000 ₽</div>
+                        </details>
+
+                        <details class="inner-dropdown">
+                            <summary>Ноты <span class="icon"></span></summary>
+                            <div class="dropdown-content">— Ваниль, Древесные, и т.д.</div>
+                        </details>
+
+                        <!-- Сбросить – eng oxirida -->
+                        <button class="clear-btn">
+                            <span class="cross"></span> Сбросить
+                        </button>
+
+                    </div>
+
+                </details>
+                
+            </div>
+
+            <div class="catalog-2">
+
+                <details class="pp-dropdown">
+
+                    <summary>По популярности <span class="icon"></span></summary>
+
+                    <div class="pp-content">
+
+                        <!-- Ichki dropdownlar -->
+                        <details class="inner-dropdown-p">
+                            <summary>По популярности</summary>
+                        </details>
+
+                        <details class="inner-dropdown-p">
+                            <summary>По рейтингу</summary>
+                        </details>
+
+                        <details class="inner-dropdown-p">
+                            <summary>Сортировка от последнего</summary>
+                        </details>
+
+                        <details class="inner-dropdown-p">
+                            <summary>Цена по убыванию</summary>
+                        </details>
+
+                        <details class="inner-dropdown-p">
+                            <summary>Цена по возрастанию</summary>
+                        </details>
+
+                    </div>
+
+                </details>
+                
+            </div>
+        
+        </div>
+
+        <div class="container market-top">
+            <div class="row market d-flex gap-3">
+            
+            <div class="market-card col d-flex flex-column gap-3">
+
+                <img src="./img/market-card.png" alt="">
+
+                <h4>The devil is a loser by Mushfig</h4>
+
+                <h4 class="volume-title">Объем мл.</h4>
+
+                <div class="volume-options">
+                    <input type="radio" name="volume" id="vol10" value="10" checked>
+                    <label for="vol10" class="vol-btn">10</label>
+
+                    <input type="radio" name="volume" id="vol30" value="30">
+                    <label for="vol30" class="vol-btn">30</label>
+
+                    <input type="radio" name="volume" id="vol50" value="50">
+                    <label for="vol50" class="vol-btn">50</label>
+
+                    <input type="radio" name="volume" id="vol100" value="100">
+                    <label for="vol100" class="vol-btn">100</label>
+                </div>
+
+                <div class="market-price d-flex justify-content-between">
+                    <h3>Стоимость:</h3>
+                    <h2>2 400,00 ₽</h2>
+                </div>
+
+                
+                <a class="market-btn justify-content-center align-items-center d-flex" href=""><button>в корзину</button></a>
+
+            </div>
+
+            <div class="market-card col d-flex flex-column gap-3">
+
+                <img src="./img/market-card.png" alt="">
+
+                <h4>The devil is a loser by Mushfig</h4>
+
+                <h4 class="volume-title">Объем мл.</h4>
+
+                <div class="volume-options">
+                    <input type="radio" name="volume" id="vol10" value="10" checked>
+                    <label for="vol10" class="vol-btn">10</label>
+
+                    <input type="radio" name="volume" id="vol30" value="30">
+                    <label for="vol30" class="vol-btn">30</label>
+
+                    <input type="radio" name="volume" id="vol50" value="50">
+                    <label for="vol50" class="vol-btn">50</label>
+
+                    <input type="radio" name="volume" id="vol100" value="100">
+                    <label for="vol100" class="vol-btn">100</label>
+                </div>
+
+                <div class="market-price d-flex justify-content-between">
+                    <h3>Стоимость:</h3>
+                    <h2>2 400,00 ₽</h2>
+                </div>
+
+                
+                <a class="market-btn justify-content-center align-items-center d-flex" href=""><button>в корзину</button></a>
+
+            </div>
+
+            <div class="market-card col d-flex flex-column gap-3">
+
+                <img src="./img/market-card.png" alt="">
+
+                <h4>The devil is a loser by Mushfig</h4>
+
+                <h4 class="volume-title">Объем мл.</h4>
+
+                <div class="volume-options">
+                    <input type="radio" name="volume" id="vol10" value="10" checked>
+                    <label for="vol10" class="vol-btn">10</label>
+
+                    <input type="radio" name="volume" id="vol30" value="30">
+                    <label for="vol30" class="vol-btn">30</label>
+
+                    <input type="radio" name="volume" id="vol50" value="50">
+                    <label for="vol50" class="vol-btn">50</label>
+
+                    <input type="radio" name="volume" id="vol100" value="100">
+                    <label for="vol100" class="vol-btn">100</label>
+                </div>
+
+                <div class="market-price d-flex justify-content-between">
+                    <h3>Стоимость:</h3>
+                    <h2>2 400,00 ₽</h2>
+                </div>
+
+                
+                <a class="market-btn justify-content-center align-items-center d-flex" href=""><button>в корзину</button></a>
+
+            </div>
+
+            <div class="market-card col d-flex flex-column gap-3">
+
+                <img src="./img/market-card.png" alt="">
+
+                <h4>The devil is a loser by Mushfig</h4>
+
+                <h4 class="volume-title">Объем мл.</h4>
+
+                <div class="volume-options">
+                    <input type="radio" name="volume" id="vol10" value="10" checked>
+                    <label for="vol10" class="vol-btn">10</label>
+
+                    <input type="radio" name="volume" id="vol30" value="30">
+                    <label for="vol30" class="vol-btn">30</label>
+
+                    <input type="radio" name="volume" id="vol50" value="50">
+                    <label for="vol50" class="vol-btn">50</label>
+
+                    <input type="radio" name="volume" id="vol100" value="100">
+                    <label for="vol100" class="vol-btn">100</label>
+                </div>
+
+                <div class="market-price d-flex justify-content-between">
+                    <h3>Стоимость:</h3>
+                    <h2>2 400,00 ₽</h2>
+                </div>
+
+                
+                <a class="market-btn justify-content-center align-items-center d-flex" href=""><button>в корзину</button></a>
+
+            </div>
+
+            <div class="market-card col d-flex flex-column gap-3">
+
+                <img src="./img/market-card.png" alt="">
+
+                <h4>The devil is a loser by Mushfig</h4>
+
+                <h4 class="volume-title">Объем мл.</h4>
+
+                <div class="volume-options">
+                    <input type="radio" name="volume" id="vol10" value="10" checked>
+                    <label for="vol10" class="vol-btn">10</label>
+
+                    <input type="radio" name="volume" id="vol30" value="30">
+                    <label for="vol30" class="vol-btn">30</label>
+
+                    <input type="radio" name="volume" id="vol50" value="50">
+                    <label for="vol50" class="vol-btn">50</label>
+
+                    <input type="radio" name="volume" id="vol100" value="100">
+                    <label for="vol100" class="vol-btn">100</label>
+                </div>
+
+                <div class="market-price d-flex justify-content-between">
+                    <h3>Стоимость:</h3>
+                    <h2>2 400,00 ₽</h2>
+                </div>
+
+                
+                <a class="market-btn justify-content-center align-items-center d-flex" href=""><button>в корзину</button></a>
+
+            </div>
+
+            <div class="market-card col d-flex flex-column gap-3">
+
+                <img src="./img/market-card.png" alt="">
+
+                <h4>The devil is a loser by Mushfig</h4>
+
+                <h4 class="volume-title">Объем мл.</h4>
+
+                <div class="volume-options">
+                    <input type="radio" name="volume" id="vol10" value="10" checked>
+                    <label for="vol10" class="vol-btn">10</label>
+
+                    <input type="radio" name="volume" id="vol30" value="30">
+                    <label for="vol30" class="vol-btn">30</label>
+
+                    <input type="radio" name="volume" id="vol50" value="50">
+                    <label for="vol50" class="vol-btn">50</label>
+
+                    <input type="radio" name="volume" id="vol100" value="100">
+                    <label for="vol100" class="vol-btn">100</label>
+                </div>
+
+                <div class="market-price d-flex justify-content-between">
+                    <h3>Стоимость:</h3>
+                    <h2>2 400,00 ₽</h2>
+                </div>
+
+                
+                <a class="market-btn justify-content-center align-items-center d-flex" href=""><button>в корзину</button></a>
+
+            </div>
+
+            <div class="market-card col d-flex flex-column gap-3">
+
+                <img src="./img/market-card.png" alt="">
+
+                <h4>The devil is a loser by Mushfig</h4>
+
+                <h4 class="volume-title">Объем мл.</h4>
+
+                <div class="volume-options">
+                    <input type="radio" name="volume" id="vol10" value="10" checked>
+                    <label for="vol10" class="vol-btn">10</label>
+
+                    <input type="radio" name="volume" id="vol30" value="30">
+                    <label for="vol30" class="vol-btn">30</label>
+
+                    <input type="radio" name="volume" id="vol50" value="50">
+                    <label for="vol50" class="vol-btn">50</label>
+
+                    <input type="radio" name="volume" id="vol100" value="100">
+                    <label for="vol100" class="vol-btn">100</label>
+                </div>
+
+                <div class="market-price d-flex justify-content-between">
+                    <h3>Стоимость:</h3>
+                    <h2>2 400,00 ₽</h2>
+                </div>
+
+                
+                <a class="market-btn justify-content-center align-items-center d-flex" href=""><button>в корзину</button></a>
+
+            </div>
+
+            <div class="market-card col d-flex flex-column gap-3">
+
+                <img src="./img/market-card.png" alt="">
+
+                <h4>The devil is a loser by Mushfig</h4>
+
+                <h4 class="volume-title">Объем мл.</h4>
+
+                <div class="volume-options">
+                    <input type="radio" name="volume" id="vol10" value="10" checked>
+                    <label for="vol10" class="vol-btn">10</label>
+
+                    <input type="radio" name="volume" id="vol30" value="30">
+                    <label for="vol30" class="vol-btn">30</label>
+
+                    <input type="radio" name="volume" id="vol50" value="50">
+                    <label for="vol50" class="vol-btn">50</label>
+
+                    <input type="radio" name="volume" id="vol100" value="100">
+                    <label for="vol100" class="vol-btn">100</label>
+                </div>
+
+                <div class="market-price d-flex justify-content-between">
+                    <h3>Стоимость:</h3>
+                    <h2>2 400,00 ₽</h2>
+                </div>
+
+                
+                <a class="market-btn justify-content-center align-items-center d-flex" href=""><button>в корзину</button></a>
+
+            </div>
+
+            <div class="market-card col d-flex flex-column gap-3">
+
+                <img src="./img/market-card.png" alt="">
+
+                <h4>The devil is a loser by Mushfig</h4>
+
+                <h4 class="volume-title">Объем мл.</h4>
+
+                <div class="volume-options">
+                    <input type="radio" name="volume" id="vol10" value="10" checked>
+                    <label for="vol10" class="vol-btn">10</label>
+
+                    <input type="radio" name="volume" id="vol30" value="30">
+                    <label for="vol30" class="vol-btn">30</label>
+
+                    <input type="radio" name="volume" id="vol50" value="50">
+                    <label for="vol50" class="vol-btn">50</label>
+
+                    <input type="radio" name="volume" id="vol100" value="100">
+                    <label for="vol100" class="vol-btn">100</label>
+                </div>
+
+                <div class="market-price d-flex justify-content-between">
+                    <h3>Стоимость:</h3>
+                    <h2>2 400,00 ₽</h2>
+                </div>
+
+                
+                <a class="market-btn justify-content-center align-items-center d-flex" href=""><button>в корзину</button></a>
+
+            </div>
+
+            <div class="market-card col d-flex flex-column gap-3">
+
+                <img src="./img/market-card.png" alt="">
+
+                <h4>The devil is a loser by Mushfig</h4>
+
+                <h4 class="volume-title">Объем мл.</h4>
+
+                <div class="volume-options">
+                    <input type="radio" name="volume" id="vol10" value="10" checked>
+                    <label for="vol10" class="vol-btn">10</label>
+
+                    <input type="radio" name="volume" id="vol30" value="30">
+                    <label for="vol30" class="vol-btn">30</label>
+
+                    <input type="radio" name="volume" id="vol50" value="50">
+                    <label for="vol50" class="vol-btn">50</label>
+
+                    <input type="radio" name="volume" id="vol100" value="100">
+                    <label for="vol100" class="vol-btn">100</label>
+                </div>
+
+                <div class="market-price d-flex justify-content-between">
+                    <h3>Стоимость:</h3>
+                    <h2>2 400,00 ₽</h2>
+                </div>
+
+                
+                <a class="market-btn justify-content-center align-items-center d-flex" href=""><button>в корзину</button></a>
+
+            </div>
+
+            <div class="market-card col d-flex flex-column gap-3">
+
+                <img src="./img/market-card.png" alt="">
+
+                <h4>The devil is a loser by Mushfig</h4>
+
+                <h4 class="volume-title">Объем мл.</h4>
+
+                <div class="volume-options">
+                    <input type="radio" name="volume" id="vol10" value="10" checked>
+                    <label for="vol10" class="vol-btn">10</label>
+
+                    <input type="radio" name="volume" id="vol30" value="30">
+                    <label for="vol30" class="vol-btn">30</label>
+
+                    <input type="radio" name="volume" id="vol50" value="50">
+                    <label for="vol50" class="vol-btn">50</label>
+
+                    <input type="radio" name="volume" id="vol100" value="100">
+                    <label for="vol100" class="vol-btn">100</label>
+                </div>
+
+                <div class="market-price d-flex justify-content-between">
+                    <h3>Стоимость:</h3>
+                    <h2>2 400,00 ₽</h2>
+                </div>
+
+                
+                <a class="market-btn justify-content-center align-items-center d-flex" href=""><button>в корзину</button></a>
+
+            </div>
+
+            <div class="market-card col d-flex flex-column gap-3">
+
+                <img src="./img/market-card.png" alt="">
+
+                <h4>The devil is a loser by Mushfig</h4>
+
+                <h4 class="volume-title">Объем мл.</h4>
+
+                <div class="volume-options">
+                    <input type="radio" name="volume" id="vol10" value="10" checked>
+                    <label for="vol10" class="vol-btn">10</label>
+
+                    <input type="radio" name="volume" id="vol30" value="30">
+                    <label for="vol30" class="vol-btn">30</label>
+
+                    <input type="radio" name="volume" id="vol50" value="50">
+                    <label for="vol50" class="vol-btn">50</label>
+
+                    <input type="radio" name="volume" id="vol100" value="100">
+                    <label for="vol100" class="vol-btn">100</label>
+                </div>
+
+                <div class="market-price d-flex justify-content-between">
+                    <h3>Стоимость:</h3>
+                    <h2>2 400,00 ₽</h2>
+                </div>
+
+                
+                <a class="market-btn justify-content-center align-items-center d-flex" href=""><button>в корзину</button></a>
+
+            </div>
+
+            
+        
+            </div>
+
+            <div class="container scroll-pages">
+                <nav aria-label="Sahifalar navigatsiyasi">
+                <ul class="pagination">
+                    <li class="page-item disabled">
+                    <a class="page-link arrow" href="#" tabindex="-1">&lt;</a>
+                    </li>
+                    <li class="page-item"><a class="page-link" href="#">1</a></li>
+                    <li class="page-item active"><a class="page-link" href="#">2</a></li>
+                    <li class="page-item"><a class="page-link" href="#">3</a></li>
+                    <li class="page-item"><a class="page-link" href="#">4</a></li>
+                    <li class="page-item disabled"><a class="page-link" href="#">…</a></li>
+                    <li class="page-item"><a class="page-link" href="#">39</a></li>
+                    <li class="page-item"><a class="page-link" href="#">40</a></li>
+                    <li class="page-item"><a class="page-link" href="#">41</a></li>
+                    <li class="page-item">
+                    <a class="page-link arrow" href="#">&gt;</a>
+                    </li>
+                </ul>
+                </nav>
+            </div>
+
+        </div>
+        
+
+        
+
+    </div>
+    <!-- catalog end -->
+
+
+    <!-- footer -->
+    <div class="footer">
+
+        <div class="container f-logo d-flex justify-content-center align-items-center">
+            <img src="./img/logo.png" alt="">
+        </div>
+
+        <div class="container footer-items">
+            <div class="row d-flex justify-content-center">
+
+                <div class="col locations d-flex flex-column gap-3">
+
+                    <div class="locate d-flex gap-2">
+                        <img src="./img/locate.png" alt="">
+                        <p>г. Астрахань: ул. Свердлова, 106;ул. Победы 55А, пав. 10.</p>
+                    </div>
+                    <div class="time d-flex gap-2">
+                        <img src="./img/clock.png" alt="">
+                        <p>Ежедневно с 9:00 до 18:00</p>
+                    </div>
+
+                </div>
+
+                <div class="col social-accounts d-flex flex-column gap-3">
+
+                    <div class="whatsapp">
+                        <img src="./img/whatsapp.png" alt="">
+                        <a href="">Мы в Whatsapp</a>
+                    </div>
+
+                    <div class="telegram">
+                        <img src="./img/telegram.png" alt="">
+                        <a href="">Мы в Telegram</a>
+                    </div>
+
+                    <div class="maill">
+                        <img src="./img/mail.png" alt="">
+                        <a href="">parfumpomotivam@gmail.com</a>
+                    </div>
+
+                </div>
+
+                <div class="col ofice">
+
+                    <img src="./img/building.png" alt="">
+                    <a href="">ИП РАГИМОВА А.М.К. ИНН 510704693888</a>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="container copyright d-flex justify-content-center align-items-center">
+
+            <p>© Parfumpomotivam 2023 <br>
+            Политика конфиденциальности</p>
+
+        </div>
+
+
+
+    </div>
+    <!-- footer end -->
+
+
+    <script src="./bootstrap.bundle.min.js"></script>
+    <script>
+    document.querySelectorAll('.market-card').forEach((card, index) => {
+    const radios = card.querySelectorAll('input[type="radio"]');
+    radios.forEach(radio => {
+        // har bir kartaga o‘ziga xos name beramiz
+        radio.name = `volume_${index}`;
+        // har bir input va label id/for ni ham unik qilamiz
+        const newId = radio.id + '_' + index;
+        const label = card.querySelector(`label[for="${radio.id}"]`);
+        radio.id = newId;
+        if (label) label.setAttribute('for', newId);
+    });
+    });
+    </script>
+
+
+</body>
+</html>
